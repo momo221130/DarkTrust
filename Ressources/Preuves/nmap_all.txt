@@ -1,0 +1,4 @@
+# Nmap 7.99 scan initiated Sun Dec 20 09:53:32 2026 as: /usr/lib/nmap/nmap --privileged -Pn -n -p- --min-rate 5000 -T4 -oG /home/Awlaadu/darktrust/nmap_all.txt 10.129.207.80
+Host: 10.129.207.80 ()	Status: Up
+Host: 10.129.207.80 ()	Ports: 443/open/tcp//https///, 3389/open/tcp//ms-wbt-server///	Ignored State: filtered (65533)
+# Nmap done at Sun Dec 20 09:53:59 2026 -- 1 IP address (1 host up) scanned in 26.47 seconds
